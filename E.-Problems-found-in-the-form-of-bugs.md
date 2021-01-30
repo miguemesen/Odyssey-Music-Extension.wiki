@@ -1,0 +1,2 @@
+## Bug when a song had copyright (solved)
+Some requested songs have copyright issues and aren't able to play on a chrome extension. There's no way around this problem, some YouTube videos have copyright and do not allow any third user to use their products, so the solution (not really a solution) was to display some text that lets the user know that their requested song is not available at the moment.
